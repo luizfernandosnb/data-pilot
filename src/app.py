@@ -59,7 +59,7 @@ def dashboard():
     st.subheader("Cinco cidades que mais vendem")
     bars = px.bar(top_cities(filtered_df), x="receita", y="cidade", orientation="h")
     bars.update_layout(xaxis_title=None, yaxis_title=None,
-                       yaxis_autorange="reversed", separators=",.")
+                    yaxis_autorange="reversed", separators=",.")
     bars.update_xaxes(tickprefix="R$ ")
     st.plotly_chart(bars, width="stretch")
 

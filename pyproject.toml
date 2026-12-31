@@ -1,24 +1,13 @@
-[build-system]
-requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
-
 [project]
-name = "data-pilot"
+name = "datapilot"
 version = "0.1.0"
-description = "Painel de vendas em Python com análise de métricas e assistente de IA."
+description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.13.14"
 dependencies = [
-    "openrouter>=1.3.117",
-    "pandas>=2.0",
-    "plotly>=5.0",
-    "python-dotenv>=1.0",
-    "streamlit>=1.50",
+    "openrouter>=1.0.3",
+    "pandas>=3.0.3",
+    "pandas-stubs>=3.0.3.260030",
+    "plotly>=6.0.0",
+    "streamlit>=1.58.2",
 ]
-
-[project.optional-dependencies]
-notebook = ["ipykernel>=6.29", "jupyter>=1.0"]
-
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["src*"]
